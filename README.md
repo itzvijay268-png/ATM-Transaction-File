@@ -1,4 +1,3 @@
-# ATM-Transaction-File
 # Bank Fund Transfer System
 
 ## Project Overview
@@ -41,4 +40,4 @@ The Bank Fund Transfer System is a console-based application developed using C++
 Console-Based Banking Application
 
 ## Developer
-Your Name
+Vijay Prajapat
